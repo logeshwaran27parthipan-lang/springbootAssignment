@@ -1,2 +1,3 @@
-# SriKrishnagreens
-This is an assignment of springboot
+Spring Boot Assignment
+
+This is my Spring Boot assignment project.
